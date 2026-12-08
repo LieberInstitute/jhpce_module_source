@@ -51,6 +51,9 @@ sed -Ei 's/(python -u|python|bash) (.*)\.(py|sh)/\1 $(which \2.\3)/g' CellNEST/c
 #   Install CellNEST python dependencies
 pip install qnorm pyvis altair torch-sparse torch-scatter
 
+#   scDRS package + CLI
+pip install scdrs
+
 conda deactivate
 
 echo 'hd_env' > .gitignore
